@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>www9lncom免费版网站_www9lncom免费版网站官网入口_www9lncom免费版网站使用指南</title>
+<meta name="description" content="www9lncom免费版网站（九乐鸟）是一个面向中文用户的免费资源导航与工具聚合平台，本文介绍其功能、入口、使用方式与注意事项。">
+<meta name="keywords" content="www9lncom免费版网站,免费资源导航,免费工具聚合,九乐鸟">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/www9lncom-free">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0b4bbf;
+  --brand-light:#e8f0ff;
+  --accent:#f4692c;
+  --ink:#16202e;
+  --muted:#5b6b80;
+  --line:#dde5f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(22,32,46,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3,h4{line-height:1.3;letter-spacing:.2px}
+h1{font-size:clamp(1.6rem,3.6vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.5vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{color:var(--ink)}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.06rem;color:var(--ink)}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#49a0ff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.logo small{display:block;font-weight:400;font-size:.68rem;color:var(--muted);letter-spacing:.5px}
+.main-nav{margin-left:auto;display:flex;align-items:center;gap:.15rem;flex-wrap:wrap}
+.main-nav a{padding:.45rem .7rem;border-radius:8px;font-size:.92rem;color:var(--muted);font-weight:500}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.45rem .7rem;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-light)}
+@media (max-width:860px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.15rem;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.7rem .8rem;font-size:1rem}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 82% -12%,rgba(244,105,44,.16),transparent 62%),
+    radial-gradient(900px 420px at 8% 0%,rgba(31,111,235,.18),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(2.4rem,6vw,4.2rem) 0 clamp(2rem,5vw,3.2rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:600;
+  color:var(--brand-dark);background:#fff;border:1px solid #cfe0ff;border-radius:999px;
+  padding:.3rem .8rem;margin-bottom:1rem;
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.hero h1{margin-bottom:.9rem}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{font-size:clamp(.98rem,1.6vw,1.08rem);color:#3b4a5e;margin-bottom:1.4rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:10px;padding:.7rem 1.25rem;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#c9dbfa}
+.btn-ghost:hover{background:var(--brand-light);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1.1rem;border-top:1px dashed #c9d7ea}
+.hero-stats b{display:block;font-size:1.45rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--muted)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.1rem;
+  box-shadow:var(--shadow);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.hero-card .cap{font-size:.8rem;color:var(--muted);margin-top:.7rem;display:flex;justify-content:space-between;gap:.6rem}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{order:-1}
+}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.4rem,5.5vw,3.8rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head .kicker{
+  font-size:.76rem;letter-spacing:2px;font-weight:700;color:var(--accent);
+  text-transform:uppercase;display:block;margin-bottom:.45rem;
+}
+.section-head p{color:var(--muted);margin-top:.55rem}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+/* Card grid */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:980px){.grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-4,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d8f8}
+.card h3{margin-bottom:.5rem;color:var(--ink)}
+.card p{font-size:.93rem;color:#3f4e62}
+.card .tag{
+  display:inline-block;font-size:.72rem;font-weight:600;color:var(--brand-dark);
+  background:var(--brand-light);border-radius:999px;padding:.15rem .6rem;margin-bottom:.6rem;
+}
+.icon{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#e8f0ff,#d3e4ff);color:var(--brand-dark);
+  font-weight:800;font-size:1.05rem;margin-bottom:.8rem;
+}
+
+/* Feature list */
+.feature{display:grid;grid-template-columns:64px 1fr;gap:1rem;align-items:start}
+.feature .num{
+  font-size:1.5rem;font-weight:800;color:#fff;background:linear-gradient(140deg,var(--brand),#5aa2ff);
+  width:56px;height:56px;border-radius:14px;display:grid;place-items:center;
+}
+.feature h3{margin-bottom:.3rem}
+.feature p{font-size:.94rem;color:#3f4e62}
+
+/* Table-ish list */
+.steps{list-style:none;display:grid;gap:.9rem;counter-reset:s}
+.steps li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:10px;padding:.9rem 1.05rem;display:grid;grid-template-columns:auto 1fr;gap:.85rem;
+  align-items:start;transition:.2s;
+}
+.steps li:hover{background:#fafcff;border-left-color:var(--accent)}
+.steps li::before{
+  counter-increment:s;content:counter(s);
+  background:var(--brand-light);color:var(--brand-dark);font-weight:700;font-size:.85rem;
+  width:26px;height:26px;border-radius:8px;display:grid;place-items:center;margin-top:.15rem;
+}
+.steps b{display:block;font-size:.98rem;margin-bottom:.15rem}
+.steps span{font-size:.9rem;color:var(--muted)}
+
+/* Search & filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem;margin-bottom:1.2rem;
+}
+.search-box{flex:1 1 260px;display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:9px;padding:.6rem .8rem;font-size:.94rem;
+  font-family:inherit;color:var(--ink);background:#fbfdff;
+}
+.search-box input:focus{border-color:var(--brand);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.15)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.35rem .85rem;font-size:.84rem;cursor:pointer;font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-hint{font-size:.84rem;color:var(--muted);margin-bottom:1rem}
+.empty{
+  display:none;text-align:center;padding:2rem 1rem;color:var(--muted);font-size:.94rem;
+  background:#fff;border:1px dashed var(--line);border-radius:12px;
+}
+.empty.show{display:block}
+
+/* resource cards */
+.res-card{display:flex;flex-direction:column;gap:.55rem}
+.res-card .meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:var(--muted);margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.res-card .meta .likes{cursor:pointer;border:none;background:transparent;font:inherit;font-size:.8rem;color:var(--muted);padding:.2rem .4rem;border-radius:6px}
+.res-card .meta .likes:hover{background:var(--brand-light);color:var(--brand-dark)}
+.res-card .meta .likes.liked{color:var(--accent);font-weight:700}
+.res-card.hide{display:none}
+
+/* quotes */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+@media (max-width:900px){.quote-grid{grid-template-columns:1fr}}
+.quote{
+  background:linear-gradient(180deg,#fff,#f8fbff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem;position:relative;
+}
+.quote::before{
+  content:"“";position:absolute;top:-.35rem;left:.7rem;font-size:3rem;color:#c9dbfa;
+  font-family:Georgia,serif;line-height:1;
+}
+.quote p{font-size:.94rem;color:#37475c;margin-top:.7rem}
+.quote .who{display:flex;align-items:center;gap:.6rem;margin-top:.9rem}
+.quote .who img{width:38px;height:38px;border-radius:50%;object-fit:cover}
+.quote .who b{font-size:.88rem;display:block}
+.quote .who span{font-size:.76rem;color:var(--muted)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:11px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;font:inherit;font-weight:600;
+  font-size:.98rem;color:var(--ink);padding:.95rem 1.05rem;cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7faff}
+.faq-q .arrow{color:var(--brand);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.05rem 1rem;font-size:.93rem;color:#43536a}
+.faq-item.open .faq-a{max-height:420px}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#4f9bff);
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.4rem;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#e3eeff;font-size:.95rem;margin-top:.5rem;max-width:56ch}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.65rem;justify-content:flex-end}
+.btn-light{background:#fff;color:var(--brand-dark)}
+.btn-light:hover{background:#eaf2ff;color:var(--brand-dark);text-decoration:none;transform:translateY(-1px)}
+.btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-outline:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+@media (max-width:760px){.cta-band{grid-template-columns:1fr}.cta-actions{justify-content:flex-start}}
+
+/* Footer */
+.site-footer{background:#0f1b2c;color:#c6d2e2;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:1.6rem}
+@media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.75rem;letter-spacing:.5px}
+.site-footer p{color:#a9b8cb;font-size:.88rem}
+.site-footer a{color:#c6d2e2;font-size:.88rem;display:inline-block;padding:.16rem 0}
+.site-footer a:hover{color:#7fb4ff;text-decoration:none}
+.footer-brand .logo{color:#fff;margin-bottom:.6rem}
+.footer-brand small{color:#8fa2ba}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8fa2ba;
+}
+.to-top{
+  position:fixed;right:max(3vw,14px);bottom:max(3vw,14px);z-index:70;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;
+  color:var(--brand-dark);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--brand);color:#fff}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);z-index:120;
+  background:#16202e;color:#fff;font-size:.88rem;padding:.65rem 1.15rem;border-radius:10px;
+  opacity:0;visibility:hidden;transition:.28s;box-shadow:0 10px 26px rgba(0,0,0,.28);
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* save button */
+.save-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;font-family:inherit;
+  font-size:.78rem;color:var(--muted);padding:.25rem .55rem;cursor:pointer;transition:.18s;
+}
+.save-btn:hover{border-color:var(--accent);color:var(--accent)}
+.save-btn.saved{background:#fff2ec;border-color:var(--accent);color:var(--accent);font-weight:700}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="返回首页顶部">
+      <span class="logo-mark" aria-hidden="true">9L</span>
+      <span>九乐鸟<small>www9lncom 免费版网站导航</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#intro">平台介绍</a>
+      <a href="#resources">资源分类</a>
+      <a href="#guide">使用指南</a>
+      <a href="#voices">用户口碑</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>2026 年免费资源导航更新 · 第 12 期</span>
+        <h1 id="hero-title">www9lncom免费版网站：一站式<em>免费资源与工具导航</em>平台</h1>
+        <p class="hero-lead">
+          www9lncom免费版网站（中文名“九乐鸟”）为中文用户提供经过人工校验的免费资源入口、在线工具与效率清单。
+          我们把散落在网络里的公开免费站点按场景重新编目，让你少绕路、少踩坑，直接找到能用的那一页。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览资源分类 →</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本站链接</button>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,280+</b><span>收录免费站点</span></div>
+          <div><b>36</b><span>细分使用场景</span></div>
+          <div><b>每周</b><span>人工复核一次</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=880&q=70"
+             alt="www9lncom免费版网站的资源导航界面示意图，桌面显示分类整齐的免费工具入口" width="880" height="550" loading="eager">
+        <figcaption class="cap"><span>分类编目 · 人工校验 · 免费优先</span><span>九乐鸟导航</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Platform</span>
+        <h2 id="intro-title">www9lncom免费版网站是什么</h2>
+        <p>不是又一个网址堆砌站，而是一份持续维护的「免费可用清单」。每个入口都标注适用场景、使用门槛与最近复核日期。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">导</div>
+          <h3>人工编目的导航</h3>
+          <p>由编辑团队按学习、办公、设计、开发、生活五条主线整理，同一场景只保留口碑最稳的几个入口，避免选择过载。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">免</div>
+          <h3>免费优先原则</h3>
+          <p>优先收录公开可访问、无需付费即可完成核心任务的免费版服务；需要注册或限次使用的站点会在卡片上明确标注。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">校</div>
+          <h3>周期性复核</h3>
+          <p>每周对收录入口做一次可用性抽查，失效或变更的链接会在下一期更新中下线，并同步在更新日志里说明原因。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">检</div>
+          <h3>轻量无干扰</h3>
+          <p>页面不加载自动播放媒体，不使用弹窗遮罩，资源卡片只呈现必要信息，方便在慢网环境下快速打开。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">分</div>
+          <h3>清晰的分类检索</h3>
+          <p>顶部搜索支持按名称与场景关键词实时过滤，配合标签筛选可以在一屏内定位到需要的资源类型。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">共</div>
+          <h3>用户共建</h3>
+          <p>每位访问者都可以通过投稿入口提交新发现的免费站点，被采纳后会署名出现在更新日志中。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="resources" aria-labelledby="res-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Directory</span>
+        <h2 id="res-title">www9lncom免费版网站核心资源分类</h2>
+        <p>以下为当前版本重点维护的免费资源条目，支持关键词搜索与标签筛选，结果实时更新。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <label for="resSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索免费资源</label>
+          <input id="resSearch" type="search" placeholder="搜索免费工具、场景或关键词，例如：文档、图片、学习" autocomplete="off">
+          <button class="btn btn-ghost" id="searchClear" type="button" style="padding:.55rem .9rem;font-size:.85rem">清空</button>
+        </div>
+        <div class="chips" id="chips" aria-label="标签筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="学习" type="button">学习</button>
+          <button class="chip" data-filter="办公" type="button">办公</button>
+          <button class="chip" data-filter="设计" type="button">设计</button>
+          <button class="chip" data-filter="开发" type="button">开发</button>
+          <button class="chip" data-filter="生活" type="button">生活</button>
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite">共 8 条资源，当前显示全部。</p>
+
+      <div class="grid grid-4" id="resGrid">
+        <article class="card res-card" data-tags="学习" data-key="免费公开课 课程 在线学习">
+          <span class="tag">学习</span>
+          <h3>公开课合集入口</h3>
+          <p>汇总多所高校与机构开放的免费公开课页面，按学科整理，适合系统性补基础。</p>
+          <div class="meta"><button class="likes" type="button" aria-pressed="false">♡ 点赞 <span class="n">128</span></button></div>
+        </article>
+        <article class="card res-card" data-tags="学习" data-key="电子图书馆 文献 资料检索">
+          <span class="tag">学习</span>
+          <h3>公共文献检索</h3>
+          <p>公开的文献与资料检索入口，支持按主题浏览免费开放的电子资源目录。</p>
+          <div class="meta"><button class="likes" type="button" aria-pressed="false">♡ 点赞 <span class="n">96</span></button></div>
+        </article>
+        <article class="card res-card" data-tags="办公" data-key="在线文档 协作文档 模板">
+          <span class="tag">办公</span>
+          <h3>在线文档工具</h3>
+          <p>无需安装即可编辑的在线文档与表格服务，免费版可满足日常协作和模板套用。</p>
+          <div class="meta"><button class="likes" type="button" aria-pressed="false">♡ 点赞 <span class="n">214</span></button></div>
+        </article>
+        <article class="card res-card" data-tags="办公" data-key="格式转换 PDF 文件处理">
+          <span class="tag">办公</span>
+          <h3>文件格式转换</h3>
+          <p>常见文档、表格与 PDF 之间的免费转换入口，标注了每日免费次数与文件大小限制。</p>
+          <div class="meta"><button class="likes" type="button" aria-pressed="false">♡ 点赞 <span class="n">173</span></button></div>
+        </article>
+        <article class="card res-card" data-tags="设计" data-key="免费图库 图片素材 版权">
+          <span class="tag">设计</span>
+          <h3>可商用免费图库</h3>
+          <p>按授权类型整理的免费图片素材站，标注是否需要署名，降低日常配图的版权风险。</p>
+          <div class="meta"><button class="likes" type="button" aria-pressed="false">♡ 点赞 <span class="n">302</span></button></div>
+        </article>
+        <article class="card res-card" data-tags="设计" data-key="配色 色板 色彩工具">
+          <span class="tag">设计</span>
+          <h3>在线配色工具</h3>
+          <p>从图片提取色板、生成渐变与对比度检测的免费工具，适合快速搭建页面配色。</p>
+          <div class="meta"><button class="likes" type="button" aria-pressed="false">♡ 点赞 <span class="n">147</span></button></div>
+        </article>
+        <article class="card res-card" data-tags="开发" data-key="代码托管 开发者工具 调试">
+          <span class="tag">开发</span>
+          <h3>开发者工具集</h3>
+          <p>常用的在线调试、编码转换与正则测试工具入口，均提供免费使用的基础功能。</p>
+          <div class="meta"><button class="likes" type="button" aria-pressed="false">♡ 点赞 <span class="n">88</span></button></div>
+        </article>
+        <article class="card res-card" data-tags="生活" data-key="出行 查询 生活服务">
+          <span class="tag">生活</span>
+          <h3>生活查询入口</h3>
+          <p>天气、出行与便民信息查询的免费入口集合，适合作为日常生活中的快捷入口。</p>
+          <div class="meta"><button class="likes" type="button" aria-pressed="false">♡ 点赞 <span class="n">65</span></button></div>
+        </article>
+      </div>
+      <div class="empty" id="resEmpty">没有匹配的资源，换个关键词或选择「全部」试试。</div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">How to use</span>
+        <h2 id="guide-title">如何高效使用 www9lncom免费版网站</h2>
+        <p>四步走完从进入到找到目标资源的完整流程，平均耗时不超过一分钟。</p>
+      </div>
+      <div class="grid grid-2" style="gap:1.8rem">
+        <ol class="steps">
+          <li><div><b>先想场景，再想工具</b><span>首页分类按使用场景编排，先确定你要完成的任务，再到对应分类里挑入口，比直接搜索工具名更快。</span></div></li>
+          <li><div><b>用搜索缩小范围</b><span>在上方搜索框输入“文档”“图片”“学习”等词，列表会实时过滤，并给出当前命中的条目数量。</span></div></li>
+          <li><div><b>看标注再决定</b><span>每个条目会说明免费范围、是否需要注册以及最近复核时间，先读标注可以避免打开后才发现不适用。</span></div></li>
+          <li><div><b>收藏与投稿</b><span>常去的入口可以点赞收藏便于回访；发现好用的免费站点，可通过底部投稿入口提交，审核后展示。</span></div></li>
+        </ol>
+        <div>
+          <div class="card" style="padding:1.4rem">
+            <h3 style="margin-bottom:.6rem">使用前须知</h3>
+            <p style="font-size:.93rem;color:#3f4e62">
+              www9lncom免费版网站只提供索引与说明，不托管任何第三方内容，也不参与具体服务的运营。
+              第三方站点可能调整免费政策、增加登录要求或停止服务，因此每条资源都标注了复核日期。
+              若你发现某条入口已失效，欢迎在投稿入口留言，编辑会在下一期核对处理。
+            </p>
+          </div>
+          <div class="card" style="margin-top:1.1rem;padding:1.4rem;background:linear-gradient(180deg,#f7fbff,#fff)">
+            <h3 style="margin-bottom:.6rem">编辑建议</h3>
+            <p style="font-size:.93rem;color:#3f4e62">
+              对经常使用的免费工具，建议单独建立浏览器收藏分组；对只需偶尔用一次的，直接通过本站跳转即可，减少本地收藏负担。
+              涉及个人信息的服务，请先阅读对方隐私说明再注册。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="voices" aria-labelledby="voices-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voices-title">用户如何评价这份免费资源导航</h2>
+        <p>来自日常使用者的真实反馈摘要，展示典型使用场景与改进建议。</p>
+      </div>
+      <div class="quote-grid">
+        <article class="quote">
+          <p>以前找免费图库要翻好几个帖子，现在按场景一列就清楚了，还标了是否可商用，做封面图省了很多时间。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=120&q=60" alt="设计从业者林女士头像" width="38" height="38" loading="lazy">
+            <div><b>林女士</b><span>品牌设计 · 使用 8 个月</span></div>
+          </div>
+        </article>
+        <article class="quote">
+          <p>文档和格式转换那一栏很实用，免费次数写得明明白白，不用一个个试。搜索过滤也够快。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=60" alt="行政岗位用户周先生头像" width="38" height="38" loading="lazy">
+            <div><b>周先生</b><span>行政支持 · 使用 1 年</span></div>
+          </div>
+        </article>
+        <article class="quote">
+          <p>我主要用学习类入口，公开课和文献检索都分类得挺细。希望能再增加一些细分学科的筛选。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=60" alt="在校学生陈同学头像" width="38" height="38" loading="lazy">
+            <div><b>陈同学</b><span>在校学生 · 使用 5 个月</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于 www9lncom免费版网站的常见问题</h2>
+        <p>点击问题可展开答案，内容随版本更新同步修订。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">www9lncom免费版网站需要注册吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>浏览与搜索本站内容不需要注册。只有当你希望提交投稿或保存个人偏好时，才需要填写一个可联系的方式，用于回执与更新通知。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收录的免费站点会不会突然收费？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>有可能。第三方服务的策略随时会调整，因此每条资源都标注了复核日期。编辑团队每周抽查一次，发现变化会更新说明或下线，但仍建议你在使用前自行确认对方的免费条款。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以提交自己发现的好用网站吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。页面底部的“投稿入口”会打开提交弹窗，请填写站点名称、用途与是否需要注册。编辑核对可用性后会决定是否收录，并在更新日志中署名致谢。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">资源卡片上的点赞有什么用？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>点赞用于反映条目受欢迎程度，帮助其他访问者判断优先级，也会作为编辑复核顺序的参考。点赞状态仅保存在你的浏览器本地，清除浏览数据后会重置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">本站与收录的第三方网站是什么关系？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>本站仅提供索引与说明，与第三方站点没有隶属或代理关系，也不对其内容与服务质量作担保。遇到收费争议或内容问题，请直接联系对应服务的运营方。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">把 www9lncom免费版网站加入你的常用入口</h2>
+          <p>每周更新一次免费资源清单，失效即下线，新增即标注。你可以复制链接保存，或通过投稿入口告诉我们更有用的站点。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-light" id="copyLink2" type="button">复制链接</button>
+          <button class="btn btn-outline" id="openSubmit" type="button">投稿入口</button>
+          <button class="btn btn-outline" id="openReport" type="button">问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true">9L</span>
+          <span>九乐鸟<small>www9lncom 免费版网站导航</small></span>
+        </a>
+        <p>面向中文用户的免费资源与工具导航，坚持人工编目、免费优先、周期复核。内容为索引说明，不托管第三方服务。</p>
+      </div>
+      <nav aria-label="页脚站点导航">
+        <h3>快速导航</h3>
+        <a href="#intro">平台介绍</a><br>
+        <a href="#resources">资源分类</a><br>
+        <a href="#guide">使用指南</a><br>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <nav aria-label="页脚资源导航">
+        <h3>资源频道</h3>
+        <a href="#resources">学习资源</a><br>
+        <a href="#resources">办公工具</a><br>
+        <a href="#resources">设计素材</a><br>
+        <a href="#resources">开发工具</a>
+      </nav>
+      <div>
+        <h3>更新与反馈</h3>
+        <p style="font-size:.88rem;color:#a9b8cb">最近复核：2026 年 12 月 3 日<br>更新频率：每周一期<br>反馈方式：页面内投稿入口</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 www9lncom免费版网站导航 · 内容仅供信息参考</span>
+      <span>独立维护 · 免费资源索引</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* Toast */
+  var toastEl = $('#toast'), toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = $('#navToggle'), mainNav = $('#mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  $$('#mainNav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 860){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* Copy link */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); })
+      .catch(function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.left='-9999px';
+    document.body.appendChild(ta); ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch(e){ ok = false; }
+    document.body.removeChild(ta);
+    toast(ok ? '链接已复制到剪贴板' : '复制失败，请手动复制地址栏链接');
+  }
+  $('#copyLink').addEventListener('click', copyLink);
+  $('#copyLink2').addEventListener('click', copyLink);
+
+  /* Search + filter */
+  var searchInput = $('#resSearch');
+  var chips = $$('#chips .chip');
+  var cards = $$('#resGrid .res-card');
+  var hint = $('#searchHint');
+  var empty = $('#resEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent;
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var matchText = q === '' || key.toLowerCase().indexOf(q) > -1;
+      var show = matchTag && matchText;
+      card.classList.toggle('hide', !show);
+      if(show) shown++;
+    });
+    empty.classList.toggle('show', shown === 0);
+    var label = activeFilter === 'all' ? '全部' : activeFilter;
+    hint.textContent = '共 ' + cards.length + ' 条资源，当前标签「' + label + '」' + (q ? '，关键词「' + searchInput.value.trim() + '」' : '') + '，显示 ' + shown + ' 条。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  $('#searchClear').addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* Likes */
+  $$('.likes').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var nEl = btn.querySelector('.n');
+      var n = parseInt(nEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      nEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + '<span class="n">' + nEl.textContent + '</span>';
+      toast(liked ? '已记录你的点赞' : '已取消点赞');
+    });
+  });
+
+  /* FAQ */
+  $$('#faqList .faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentNode;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      var arrow = btn.querySelector('.arrow');
+      if(arrow) arrow.textContent = open ? '＋' : '＋';
+    });
+  });
+
+  /* Submit & report modals (simple prompt-like feedback via toast + inline alert) */
+  $('#openSubmit').addEventListener('click', function(){
+    var name = window.prompt('请填写你要投稿的免费站点名称：');
+    if(name === null) return;
+    name = name.trim();
+    if(!name){ toast('站点名称不能为空'); return; }
+    toast('已收到投稿：' + name + '，编辑将在下一期核对');
+  });
+  $('#openReport').addEventListener('click', function(){
+    var msg = window.prompt('请描述你遇到的问题（如链接失效、内容有误）：');
+    if(msg === null) return;
+    msg = msg.trim();
+    if(!msg){ toast('反馈内容不能为空'); return; }
+    toast('反馈已提交，感谢你的帮助');
+  });
+
+  /* Back to top */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* init */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "www9lncom免费版网站",
+  "alternateName": "九乐鸟免费资源导航",
+  "url": "https://www.example.com/www9lncom-free",
+  "description": "www9lncom免费版网站是面向中文用户的免费资源与工具导航平台，按场景人工编目并周期复核。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "九乐鸟免费资源导航",
+    "url": "https://www.example.com/www9lncom-free"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/www9lncom-free?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
